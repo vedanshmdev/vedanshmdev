@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="Vedansh Mishra, software engineer at CrimsonLogic, Bengaluru">
 <rect width="960" height="300" fill="#ffffff"/>
 <rect x="40" y="24" width="880" height="1.5" fill="#1b1916"/>
-<rect x="40" y="44" width="8" height="8" fill="#e8561c"/>
-<text x="58" y="52" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#6b665e">github.com/vedanshmdev</text>
+<rect x="40" y="44" width="8" height="8" fill="#0e7490"/>
+<text x="58" y="52" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#6b665e">vedanshmishra.com</text>
 <text x="920" y="52" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#6b665e">README</text>
 <text x="38" y="128" font-family="'IBM Plex Sans','Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="54" font-weight="500" letter-spacing="-1.6" fill="#1b1916">Vedansh Mishra</text>
 <text x="40" y="164" font-family="'IBM Plex Sans','Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" fill="#6b665e">Backend systems and developer tools.</text>
 <rect x="40" y="222" width="22" height="40" fill="#efece6"/>
-<rect x="40" y="222" width="22" height="40" fill="#e8561c"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3300;0.3310;0.4000;0.5200;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3300;0.3310;0.4000;0.5200;1.0000"/></rect>
+<rect x="40" y="222" width="22" height="40" fill="#0e7490"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3300;0.3310;0.4000;0.5200;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3300;0.3310;0.4000;0.5200;1.0000"/></rect>
 <rect x="68" y="222" width="22" height="40" fill="#efece6"/>
-<rect x="68" y="222" width="22" height="40" fill="#e8561c"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3120;0.3130;0.5200;0.6400;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3120;0.3130;0.5200;0.6400;1.0000"/></rect>
+<rect x="68" y="222" width="22" height="40" fill="#0e7490"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3120;0.3130;0.5200;0.6400;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.3120;0.3130;0.5200;0.6400;1.0000"/></rect>
 <rect x="96" y="222" width="22" height="40" fill="#efece6"/>
-<rect x="96" y="222" width="22" height="40" fill="#e8561c"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2940;0.2950;0.6400;0.7600;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2940;0.2950;0.6400;0.7600;1.0000"/></rect>
+<rect x="96" y="222" width="22" height="40" fill="#0e7490"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2940;0.2950;0.6400;0.7600;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2940;0.2950;0.6400;0.7600;1.0000"/></rect>
 <rect x="124" y="222" width="22" height="40" fill="#efece6"/>
-<rect x="124" y="222" width="22" height="40" fill="#e8561c"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2760;0.2770;0.7600;0.8800;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2760;0.2770;0.7600;0.8800;1.0000"/></rect>
+<rect x="124" y="222" width="22" height="40" fill="#0e7490"><animate attributeName="height" values="40;40;0;0;40;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2760;0.2770;0.7600;0.8800;1.0000"/><animate attributeName="y" values="222;222;262;262;222;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2760;0.2770;0.7600;0.8800;1.0000"/></rect>
 <rect x="152" y="222" width="22" height="40" fill="#efece6"/>
-<rect x="152" y="222" width="22" height="40" fill="#e8561c"><animate attributeName="height" values="40;40;0;0;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2580;0.2590;0.8800;1.0000"/><animate attributeName="y" values="222;222;262;262;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2580;0.2590;0.8800;1.0000"/></rect>
+<rect x="152" y="222" width="22" height="40" fill="#0e7490"><animate attributeName="height" values="40;40;0;0;40" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2580;0.2590;0.8800;1.0000"/><animate attributeName="y" values="222;222;262;262;222" dur="10.0s" repeatCount="indefinite" keyTimes="0.0000;0.2580;0.2590;0.8800;1.0000"/></rect>
 <rect x="600" y="84" width="320" height="1" fill="#e4e1da"/>
 <text x="600" y="107" font-family="'IBM Plex Sans','Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#6b665e">Role</text>
 <text x="704" y="107" font-family="'IBM Plex Sans','Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#1b1916">Software Engineer</text>

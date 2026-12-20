@@ -7,16 +7,18 @@ I'm a software engineer at **CrimsonLogic**, where I own the migration of a lega
 
 Outside work I build developer tools and learn by shipping.
 
+**Portfolio →** [vedanshmishra.com](https://www.vedanshmishra.com) &nbsp;<sub>case studies, experience and live GitHub activity</sub>
+
 ### ■ Selected work
 
 <table>
   <tr>
     <td width="28%" valign="top">
-      <a href="https://github.com/vedanshmdev/ctx-bridge"><b>ctx-bridge</b></a><br>
+      <a href="https://github.com/vedanshmdev/ctx-handover"><b>ctx-handover</b></a> · <a href="https://www.npmjs.com/package/ctx-handover">npm ↗</a><br>
       <sub><code>TypeScript</code> <code>Node.js</code> <code>MCP SDK</code></sub>
     </td>
     <td valign="top">
-      Switch between Claude Code and Codex CLI without losing the thread. A local-first CLI and stdio MCP server that compiles live coding context into a <b>~350-token handoff</b>.
+      Switch between Claude Code and Codex CLI without losing the thread. A local-first CLI and stdio MCP server that compiles live coding context into a <b>~350-token handoff</b>. Published on npm.
     </td>
   </tr>
   <tr>
@@ -45,7 +47,6 @@ Outside work I build developer tools and learn by shipping.
 
 ### ■ Elsewhere
 
-[Email](mailto:vedanshmdev@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vedanshmdev/) &nbsp;·&nbsp; [X](https://x.com/vedanshmdev)
-<!-- Add the portfolio link once it is deployed: &nbsp;·&nbsp; [Portfolio](https://your-domain) -->
+[Portfolio](https://www.vedanshmishra.com) &nbsp;·&nbsp; [Email](mailto:vedanshmdev@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vedanshmdev/) &nbsp;·&nbsp; [X](https://x.com/vedanshmdev)
 
 <sub>B.Tech CSE, RGIPT (2025) · Qualified IIT JEE Advanced 2021</sub>
